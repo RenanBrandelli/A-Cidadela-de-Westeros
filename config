@@ -1,0 +1,8 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[user]
+	name = Leonardo Lopes
+	email = 147109900+LeonardoLopesMMZ@users.noreply.github.com
